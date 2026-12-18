@@ -38,7 +38,7 @@ jobs:
             --accept '200..=299,429'
             --root-dir ${{ github.workspace }}
             --index-files index.html
-            --remap '^https://beau-finopsorg\.github\.io/focus-tools/(.*)$ file://${{ github.workspace }}/$1'
+            --remap '^https://bnelford\.github\.io/focus-tools/(.*)$ file://${{ github.workspace }}/$1'
             --exclude-path .github
             --exclude-path spec-compare/data
             --exclude-path 404.html
