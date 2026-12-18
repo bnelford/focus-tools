@@ -1,23 +1,23 @@
 # FOCUS tools
 
 [![Unofficial community project](https://img.shields.io/badge/unofficial-community%20project-c5f24a?labelColor=0a0a0b)](DISCLAIMER.md)
-[![Website](https://img.shields.io/website?url=https%3A%2F%2Fbeau-finopsorg.github.io%2Ffocus-tools%2F&label=site)](https://beau-finopsorg.github.io/focus-tools/)
-[![Links](https://github.com/beau-finopsorg/focus-tools/actions/workflows/links.yml/badge.svg)](https://github.com/beau-finopsorg/focus-tools/actions/workflows/links.yml)
+[![Website](https://img.shields.io/website?url=https%3A%2F%2Fbnelford.github.io%2Ffocus%2Ffocus-tools%2F&label=site)](https://bnelford.github.io/focus-tools/)
+[![Links](https://github.com/bnelford/focus-tools/actions/workflows/links.yml/badge.svg)](https://github.com/bnelford/focus-tools/actions/workflows/links.yml)
 [![Schema maps: FOCUS 1.0–1.5](https://img.shields.io/badge/schema%20maps-FOCUS%201.0%E2%80%931.5-3b6a00)](schema-maps/FOCUS_Schema_Maps.html)
 [![Code: MIT](https://img.shields.io/badge/code-MIT-555)](LICENSE)
 [![Docs: CC BY 4.0](https://img.shields.io/badge/docs-CC%20BY%204.0-555)](LICENSE-DOCS)
-[![Last commit](https://img.shields.io/github/last-commit/beau-finopsorg/focus-tools)](https://github.com/beau-finopsorg/focus-tools/commits/main)
-[![Open issues](https://img.shields.io/github/issues/beau-finopsorg/focus-tools)](https://github.com/beau-finopsorg/focus-tools/issues)
+[![Last commit](https://img.shields.io/github/last-commit/bnelford/focus-tools)](https://github.com/bnelford/focus-tools/commits/main)
+[![Open issues](https://img.shields.io/github/issues/bnelford/focus-tools)](https://github.com/bnelford/focus-tools/issues)
 
 Community reference tools for working with the FinOps Open Cost and Usage Specification (FOCUS). The specification is published at https://focus.finops.org.
 
 ## Unofficial
 
-These tools are a personal and community project by Beau Nelford, FOCUS Technical Community Architect, acting in a personal and community capacity. They are not official FOCUS, FinOps Foundation, or Linux Foundation publications, and they do not state a project position. See [DISCLAIMER.md](DISCLAIMER.md).
+These tools are a personal and community project by Beau Nelford. They are not official FOCUS, FinOps Foundation, or Linux Foundation publications, and they do not state a project position. See [DISCLAIMER.md](DISCLAIMER.md).
 
 ## Website
 
-The tools are published at https://beau-finopsorg.github.io/focus-tools/. That site is the interactive schema maps (FOCUS 1.0 through 1.5), the version PDFs, the spec compare, column history, and change map tools, the reference architectures, the column graph, and nine hands-on labs (export, pipeline, anomaly, allocation, unit economics, commitment, forecasting, reconciliation, semantic layer), with the unofficial banner on the landing page.
+The tools are published at https://bnelford.github.io/focus-tools/. That site is the interactive schema maps (FOCUS 1.0 through 1.5), the version PDFs, the spec compare, column history, and change map tools, the reference architectures, the column graph, and nine hands-on labs (export, pipeline, anomaly, allocation, unit economics, commitment, forecasting, reconciliation, semantic layer), with the unofficial banner on the landing page.
 
 Version 1.5 was ratified on December 3, 2026.
 
@@ -49,11 +49,11 @@ A schema map for a specification version that is not yet released is a candidate
 
 ## Report a tool bug
 
-Open a [tool bug issue](https://github.com/beau-finopsorg/focus-tools/issues/new?template=tool-bug.yml). Say which tool, which version, and how to repeat it.
+Open a [tool bug issue](https://github.com/bnelford/focus-tools/issues/new?template=tool-bug.yml). Say which tool, which version, and how to repeat it.
 
 ## Report a schema map correction
 
-Open a [schema map correction issue](https://github.com/beau-finopsorg/focus-tools/issues/new?template=schema-map-correction.yml). Link the part of the specification that shows the right answer. For feedback on the specification itself, use https://focus.finops.org/feedback/.
+Open a [schema map correction issue](https://github.com/bnelford/focus-tools/issues/new?template=schema-map-correction.yml). Link the part of the specification that shows the right answer. For feedback on the specification itself, use https://focus.finops.org/feedback/.
 
 ## Contribute
 
@@ -68,5 +68,5 @@ See [LICENSE-NOTES.md](LICENSE-NOTES.md).
 
 ## Sibling repos
 
-- https://github.com/beau-finopsorg/focus-ecosystem: a community link index.
-- https://github.com/beau-finopsorg/focus-gap-analyses: dated readings of public vendor documentation.
+- https://github.com/bnelford/focus-ecosystem: a community link index.
+- https://github.com/bnelford/focus-gap-analyses: dated readings of public vendor documentation.

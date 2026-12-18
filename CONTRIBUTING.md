@@ -4,8 +4,8 @@ These are unofficial community tools. See [DISCLAIMER.md](DISCLAIMER.md).
 
 ## Bugs and corrections
 
-- Tool bug: open a [tool bug issue](https://github.com/beau-finopsorg/focus-tools/issues/new?template=tool-bug.yml).
-- Schema map correction: open a [schema map correction issue](https://github.com/beau-finopsorg/focus-tools/issues/new?template=schema-map-correction.yml) and link the specification text that supports it.
+- Tool bug: open a [tool bug issue](https://github.com/bnelford/focus-tools/issues/new?template=tool-bug.yml).
+- Schema map correction: open a [schema map correction issue](https://github.com/bnelford/focus-tools/issues/new?template=schema-map-correction.yml) and link the specification text that supports it.
 
 ## Pull requests
 
