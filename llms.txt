@@ -1,6 +1,6 @@
 # FOCUS tools (unofficial)
 
-> Free, open-source reference tools for the FinOps Open Cost and Usage Specification (FOCUS), versions 1.0 through 1.5. An unofficial community project by Beau Nelford, acting in a personal and community capacity. Not an official FOCUS, FinOps Foundation, or Linux Foundation publication; the published specification at https://focus.finops.org is authoritative.
+> Free, open-source reference tools for the FinOps Open Cost and Usage Specification (FOCUS), versions 1.0 through 1.5. An unofficial community project by Beau Nelford. Not an official FOCUS, FinOps Foundation, or Linux Foundation publication; the published specification at https://focus.finops.org is authoritative.
 
 The home page is also available as Markdown at https://bnelford.github.io/focus-tools/index.md. The tools are interactive pages that need JavaScript; each has a Human | Machine toggle that renders its text as Markdown in the browser.
 

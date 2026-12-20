@@ -78,4 +78,4 @@ Nine unofficial labs on the same synthetic FOCUS 1.5 month. The export and anoma
 
 Found a mistake, or want a tool that isn't here? Open an issue or a pull request on [GitHub](https://github.com/bnelford/focus-tools). For the specification itself, use the FOCUS feedback page at [focus.finops.org](https://focus.finops.org).
 
-Unofficial community project by Beau Nelford, acting in a personal and community capacity. Not an official FOCUS, FinOps Foundation, or Linux Foundation publication. The published specification at https://focus.finops.org is authoritative.
+Unofficial community project by Beau Nelford. Not an official FOCUS, FinOps Foundation, or Linux Foundation publication. The published specification at https://focus.finops.org is authoritative.
