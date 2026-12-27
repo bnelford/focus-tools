@@ -10,18 +10,24 @@ plus `&embed=1` for the panel.
 
 ## Data
 
-`data/columns.js` is generated from the schema map, which stays the single source of truth. Rebuild it
-after changing `schema-maps/FOCUS_Schema_Maps.html`:
+`data/columns.js` and `data/columns.json` are generated from the schema map, which stays the single
+source of truth. Rebuild them after changing `schema-maps/FOCUS_Schema_Maps.html`:
 
     python3 column-history/build-data.py
 
-`--check` exits 1 if the file is stale. Standard library only.
+`--check` exits 1 if either file is stale. Standard library only.
 
-The file sets `window.FOCUS_COLUMN_HISTORY` (a script, not JSON, so the page also works from `file://`):
+`columns.js` sets `window.FOCUS_COLUMN_HISTORY` (a script, not JSON, so the page also works from `file://`):
 `versions` lists each version sheet in order with its ratification date and every column entry on it
 (ID, display name, dataset, category, flags `N` new, `C` changed, `D` deprecated, `M` mandatory, change
 and deprecation notes, specification link, and whether the dataset is a preview). Descriptions are
 stored once in `texts` and referenced by index.
+
+`columns.json` holds the same data for other programs to read. `format` is the format version, raised when
+a change would break readers. Each entry in `versions` has `version`, `status` (the sheet's date line),
+`ratified` (ISO date, or null if not ratified), and `columns`. Each column has `id`, `name`, `dataset`,
+`category`, `text` (an index into `texts`), `introduced`, `url`, the booleans `new`, `changed`,
+`deprecated`, `mandatory`, and `preview`, and, where they apply, `changeNote` and `deprecationNote`.
 
 These are unofficial community tools. If a tool and the published specification disagree, the
 specification is right.
